@@ -32,16 +32,18 @@ Note: This will effect all .txt documents handled by Notepad++.
 ### Also Note: This UDL interprets every "" section as an attribute, and every \`\` as a plain text block for display in game. While this doesn't effect gameplay or coding at all, it will look pretty if you use \`\` for every plain text area, even if it is not traditionally done that way (like "mission \`\<your mission here\>\`" rather than mission "\<your mission here>") to ensure text that is not relevant is not highlighted as an operator or attribute.
 
 ## Gallery
-
-Basic Mission
+For v.3
+Basic Mission:
 <img width="1019" height="594" alt="Screenshot 2026-10-12 114449" src="https://github.com/user-attachments/assets/62bec6c3-b35b-4db5-bffe-26f5bade9a96" />
-Governments
+Governments:
 <img width="988" height="289" alt="Screenshot 2026-10-12 114946" src="https://github.com/user-attachments/assets/48bd4aa0-8ed9-4658-b35b-67045e5b05de" />
-Phrases
+Phrases:
 <img width="1026" height="110" alt="Screenshot 2026-10-12 114841" src="https://github.com/user-attachments/assets/3b10a5b6-3e24-4329-a538-d135c5f4d904" />
-Outfits
+Outfits:
 <img width="1015" height="244" alt="Screenshot 2026-10-12 114756" src="https://github.com/user-attachments/assets/77812c94-2fc3-45fd-8724-0ac514b1662f" />
 
 ## Future Development
--Autocompletion lists for common keywords (see keywords folder for classification of types)
+-Autocompletion lists for common keywords (see keywords folder for classification of types) This will necessitate changing to a non-UDL format, very large scale!
 -Support for non-wiki items like series, formations, and others
+
+
